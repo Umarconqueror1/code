@@ -1,0 +1,81 @@
+/**
+ * Central mock data barrel.
+ * Import everything from here: `import { SEED_TAGS, useMockTickets } from '../../mockData'`
+ */
+
+// Static seed data
+export {
+    SEED_DASHBOARD_STATS,
+    SEED_TICKETS,
+    SEED_ACTIVITY,
+    SEED_PERFORMANCE,
+    SEED_SLA_CHART,
+    SEED_SLA_BY_PERIOD,
+    SEED_PERF_BY_PERIOD,
+    SEED_ORGANIZATION,
+    SEED_USERS,
+    SEED_CURRENT_USER,
+    SEED_TEAMS,
+    SEED_MAILBOXES,
+    SEED_THREADS,
+    SEED_MESSAGES,
+    SEED_FOLDERS,
+    SEED_TAGS,
+    SEED_RULES,
+    SEED_SLA_POLICIES,
+    SEED_SIGNATURES,
+    SEED_CONTACTS,
+    SEED_COMPANIES,
+    SEED_CALENDAR_EVENTS,
+    SEED_NOTIFICATIONS,
+    SEED_WEBHOOKS,
+    SEED_AUDIT_LOG,
+    SEED_ANALYTICS,
+    SEED_EXPORTS,
+    SEED_ACTIVE_SESSIONS,
+} from './data';
+
+// Backward-compat aliases (old MOCK_* names → new SEED_* names)
+export {
+    SEED_DASHBOARD_STATS as MOCK_DASHBOARD_STATS,
+    SEED_TICKETS as MOCK_TICKETS,
+    SEED_ACTIVITY as MOCK_ACTIVITY,
+    SEED_PERFORMANCE as MOCK_PERFORMANCE,
+    SEED_SLA_CHART as MOCK_SLA_CHART,
+    SEED_ORGANIZATION as MOCK_ORGANIZATION,
+    SEED_USERS as MOCK_USERS,
+    SEED_CURRENT_USER as MOCK_CURRENT_USER,
+    SEED_TEAMS as MOCK_TEAMS,
+    SEED_MAILBOXES as MOCK_MAILBOXES,
+    SEED_THREADS as MOCK_THREADS,
+    SEED_MESSAGES as MOCK_MESSAGES,
+    SEED_FOLDERS as MOCK_FOLDERS,
+    SEED_TAGS as MOCK_TAGS,
+    SEED_RULES as MOCK_RULES,
+    SEED_SLA_POLICIES as MOCK_SLA_POLICIES,
+    SEED_SIGNATURES as MOCK_SIGNATURES,
+    SEED_CONTACTS as MOCK_CONTACTS,
+    SEED_COMPANIES as MOCK_COMPANIES,
+    SEED_CALENDAR_EVENTS as MOCK_CALENDAR_EVENTS,
+    SEED_NOTIFICATIONS as MOCK_NOTIFICATIONS,
+    SEED_WEBHOOKS as MOCK_WEBHOOKS,
+    SEED_AUDIT_LOG as MOCK_AUDIT_LOG,
+    SEED_ANALYTICS as MOCK_ANALYTICS,
+    SEED_EXPORTS as MOCK_EXPORTS,
+    SEED_ACTIVE_SESSIONS as MOCK_ACTIVE_SESSIONS,
+} from './data';
+
+// Reactive store hooks & actions
+export {
+    useMockTickets,
+    useMockActivity,
+    useMockStats,
+    useMockThreads,
+    useMockMessages,
+    useMockPerformance,
+    useMockSLAChart,
+    updateTicketStatus,
+    assignTicket,
+    addActivity,
+    updateThreadStatus,
+} from './store';

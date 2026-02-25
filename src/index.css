@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+
+/* ---- Base styles ---- */
+body {
+    font-family: var(--font-body);
+    font-weight: var(--fw-regular);
+    color: var(--color-text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Headlines use Inter */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-headline);
+}
+
+/* Buttons and UI labels use Inter Medium */
+button,
+[role="button"],
+label {
+    font-family: var(--font-ui);
+}
+
+/* Code / monospace */
+code,
+pre,
+.font-mono {
+    font-family: var(--font-mono);
+}
+
+/* Disable focus highlight (per requested UI behavior) */
+*:focus,
+*:focus-visible {
+    outline: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus,
+button:focus,
+[role="button"]:focus {
+    outline: none;
+    box-shadow: none !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--color-input-border);
+}
+
+/* Hide scrollbars (keep scrolling enabled) */
+.no-scrollbar {
+    -ms-overflow-style: none; /* IE/Edge legacy */
+    scrollbar-width: none; /* Firefox */
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none; /* Chrome/Safari */
+}
